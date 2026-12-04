@@ -2,7 +2,7 @@
 ### AI-Powered Agricultural Supply Chain Intelligence Platform
 
 **Connecting Farmers to Better Markets Through Artificial Intelligence**
-
+Author: Mariam-203
 <p align="center">
   <strong>Predict. Match. Optimize. Reduce Waste.</strong>
 </p>
@@ -279,7 +279,7 @@ The initial development is organized into a four-day hackathon sprint.
 
 ---
 
-## 👥 Team
+## Team
 
 WASLA is developed by a collaborative three-member team.
 
