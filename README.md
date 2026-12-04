@@ -3,7 +3,8 @@
 
 **Connecting Farmers to Better Markets Through Artificial Intelligence**
 
-Author: Mariam-203
+
+**Author:** Mariam-203
 <p align="center">
   <strong>Predict. Match. Optimize. Reduce Waste.</strong>
 </p>
