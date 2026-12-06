@@ -1,3 +1,4 @@
+from backend.api.lots import router as lots_router
 from fastapi import FastAPI
 from backend.api.recommendations import router as recommendations_router
 
@@ -23,3 +24,4 @@ def health_check():
 
 
 app.include_router(recommendations_router, tags=["Recommendations"])
+app.include_router(lots_router, tags=["Lot Management"])
