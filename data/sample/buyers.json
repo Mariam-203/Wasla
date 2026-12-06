@@ -1,0 +1,38 @@
+[
+    {
+        "buyer_id": 1,
+        "name": "El Obour Wholesale Trader",
+        "location": "El Obour Market",
+        "crop": "Tomato",
+        "min_quantity_kg": 100,
+        "max_quantity_kg": 5000,
+        "accepted_grades": ["A", "B"],
+        "price_per_kg": 12.5,
+        "distance_km": 5,
+        "max_delivery_hours": 12
+    },
+    {
+        "buyer_id": 2,
+        "name": "Fresh Produce Company",
+        "location": "El Obour Market",
+        "crop": "Tomato",
+        "min_quantity_kg": 500,
+        "max_quantity_kg": 10000,
+        "accepted_grades": ["A"],
+        "price_per_kg": 14,
+        "distance_km": 8,
+        "max_delivery_hours": 8
+    },
+    {
+        "buyer_id": 3,
+        "name": "Local Vegetable Distributor",
+        "location": "El Obour Market",
+        "crop": "Tomato",
+        "min_quantity_kg": 50,
+        "max_quantity_kg": 2000,
+        "accepted_grades": ["A", "B", "C"],
+        "price_per_kg": 11.5,
+        "distance_km": 3,
+        "max_delivery_hours": 18
+    }
+]
