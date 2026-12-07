@@ -1,0 +1,120 @@
+{
+  "test_months": 12,
+  "metadata": {
+    "country": "Egypt",
+    "commodity": "Tomatoes",
+    "market": "National Average",
+    "unit": "Kg",
+    "currency": "EGP",
+    "pricetype": "RETAIL",
+    "source": "FAO FPMA domestic prices (Egypt, Tomatoes) via third-party mirror tezamo/FPMA"
+  },
+  "results": {
+    "horizon_1": {
+      "ml_candidate_chosen_on_training_block": "gradient_boosting",
+      "range_coverage": {
+        "n_points": 12,
+        "inside": 9,
+        "share_inside": 0.75
+      }
+    },
+    "horizon_3": {
+      "ml_candidate_chosen_on_training_block": "gradient_boosting",
+      "range_coverage": {
+        "n_points": 10,
+        "inside": 8,
+        "share_inside": 0.8
+      }
+    }
+  },
+  "scores": [
+    {
+      "method": "model",
+      "horizon_months": 1,
+      "n_points": 12,
+      "mae": 2.5519,
+      "rmse": 3.5644,
+      "mape_pct": 21.6068,
+      "mae_vs_last_value_pct": -16.1935
+    },
+    {
+      "method": "last_value",
+      "horizon_months": 1,
+      "n_points": 12,
+      "mae": 3.045,
+      "rmse": 4.0598,
+      "mape_pct": 26.2993,
+      "mae_vs_last_value_pct": 0.0
+    },
+    {
+      "method": "seasonal_naive",
+      "horizon_months": 1,
+      "n_points": 12,
+      "mae": 4.2167,
+      "rmse": 5.6554,
+      "mape_pct": 41.0902,
+      "mae_vs_last_value_pct": 38.4784
+    },
+    {
+      "method": "model",
+      "horizon_months": 3,
+      "n_points": 10,
+      "mae": 3.3813,
+      "rmse": 4.2529,
+      "mape_pct": 31.893,
+      "mae_vs_last_value_pct": -11.4846
+    },
+    {
+      "method": "last_value",
+      "horizon_months": 3,
+      "n_points": 10,
+      "mae": 3.82,
+      "rmse": 5.0614,
+      "mape_pct": 31.74,
+      "mae_vs_last_value_pct": 0.0
+    },
+    {
+      "method": "seasonal_naive",
+      "horizon_months": 3,
+      "n_points": 10,
+      "mae": 4.711,
+      "rmse": 6.1202,
+      "mape_pct": 43.9554,
+      "mae_vs_last_value_pct": 23.3246
+    }
+  ],
+  "permutation_importance": {
+    "ratio_2": {
+      "importance_mean": 0.0677,
+      "importance_std": 0.03431
+    },
+    "month_sin": {
+      "importance_mean": 0.03084,
+      "importance_std": 0.01541
+    },
+    "ratio_6": {
+      "importance_mean": 0.02487,
+      "importance_std": 0.01492
+    },
+    "month_cos": {
+      "importance_mean": 0.00919,
+      "importance_std": 0.00834
+    },
+    "mean_ratio_6": {
+      "importance_mean": 0.00571,
+      "importance_std": 0.0109
+    },
+    "ratio_3": {
+      "importance_mean": -0.00114,
+      "importance_std": 0.01011
+    },
+    "ratio_12": {
+      "importance_mean": -0.00435,
+      "importance_std": 0.0113
+    },
+    "mean_ratio_3": {
+      "importance_mean": -0.00641,
+      "importance_std": 0.00409
+    }
+  }
+}

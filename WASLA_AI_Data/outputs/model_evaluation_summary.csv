@@ -1,0 +1,7 @@
+method,horizon_months,n_points,mae,rmse,mape_pct,mae_vs_last_value_pct
+model,1,12,2.5519,3.5644,21.6068,-16.1935
+last_value,1,12,3.045,4.0598,26.2993,0.0
+seasonal_naive,1,12,4.2167,5.6554,41.0902,38.4784
+model,3,10,3.3813,4.2529,31.893,-11.4846
+last_value,3,10,3.82,5.0614,31.74,0.0
+seasonal_naive,3,10,4.711,6.1202,43.9554,23.3246

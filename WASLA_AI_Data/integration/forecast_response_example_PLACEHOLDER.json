@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "status": "ok",
+  "data_type": "illustrative_placeholder",
+  "crop": "PLACEHOLDER_CROP",
+  "market": "PLACEHOLDER_MARKET",
+  "country": "PLACEHOLDER_COUNTRY",
+  "price_type": "PLACEHOLDER_PRICE_TYPE",
+  "currency": "XXX",
+  "unit": "PLACEHOLDER_UNIT",
+  "data_source": "PLACEHOLDER - NOT REAL DATA",
+  "generated_at": "2000-01-01",
+  "last_observed_month": "2000-01",
+  "last_observed_price": 111.11,
+  "horizon_months": 3,
+  "model_name": "random_forest",
+  "forecast": [
+    {"forecast_month": "2000-02", "predicted_price": 222.22, "indicative_low": 111.11, "indicative_high": 333.33},
+    {"forecast_month": "2000-03", "predicted_price": 222.22, "indicative_low": 111.11, "indicative_high": 333.33},
+    {"forecast_month": "2000-04", "predicted_price": 222.22, "indicative_low": 111.11, "indicative_high": 333.33}
+  ],
+  "expected_change_pct": 100.0,
+  "uncertainty": {
+    "type": "indicative_range",
+    "calibrated": false,
+    "nominal_level": 0.8,
+    "method": "PLACEHOLDER - see README for the real method",
+    "sample_size": 12
+  },
+  "warnings": ["ILLUSTRATIVE PLACEHOLDER. Values are not prices or predictions."],
+  "caveat": "ILLUSTRATIVE PLACEHOLDER ONLY - do not display, store or treat as a market forecast."
+}
