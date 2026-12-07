@@ -1,0 +1,9 @@
+{
+  "source": "FAO FPMA domestic prices (Egypt, Tomatoes) via third-party mirror tezamo/FPMA",
+  "access_route": "fpma_mirror",
+  "url": "https://raw.githubusercontent.com/tezamo/FPMA/main/all_commodity/domestic_commodity.csv",
+  "downloaded_file_sha256": "72049027d53ed4ca86490fe521647b9fe297617dfa1dc85ccbcd45d83e7d70fe",
+  "rows_kept": 132,
+  "note": "Secondary copy of FAO FPMA data (underlying series may come from third-party providers). Not downloaded from FAO directly.",
+  "retrieved_at": "2026-12-06T21:39:33+00:00"
+}
