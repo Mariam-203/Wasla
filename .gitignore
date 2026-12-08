@@ -3,3 +3,12 @@ __pycache__/
 *.py[cod]
 .env
 .pytest_cache/
+# WASLA temporary AI forecasting files
+Wasla_Backend.zip
+backend/ai_forecasting/price_model.backup.joblib
+backend/ai_forecasting/price_model_new.joblib
+backend/ai_forecasting/source.backup.json
+backend/ai_forecasting/data/monthly_prices.backup.csv
+backend/ai_forecasting/data/monthly_prices_new.csv
+__pycache__/
+*.py[cod]

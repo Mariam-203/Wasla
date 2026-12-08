@@ -486,3 +486,19 @@ A suitable open-source license will be selected before public distribution. Thir
   <strong>WASLA 🌱</strong><br/>
   Connecting Agriculture. Empowering Farmers. Reducing Waste.
 </p>
+
+
+## Price Forecasting API (AI integration)
+
+- `GET /forecast?horizon=3` returns the AI workstream's schema-v1 forecast payload.
+- Supported horizon: 1 to 6 months.
+- The model artifact, monthly processed history, preprocessing module, forecasting module and JSON schema are stored under `backend/ai_forecasting/`.
+- Install dependencies with `pip install -r requirements.txt`. The saved model was created with scikit-learn 1.9.1, so the requirements pin that version to avoid model deserialization version warnings.
+- The bundled historical series ends in December 2025. Until the team refreshes the data and retrains the model, the API returns an explicit stale-data warning. Do not present its forecast months as future/current predictions.
+- Source series metadata: Egypt, Tomatoes, National Average, RETAIL, EGP/Kg. This is a historical public-data retail outlook, not a farmgate quote or a buyer offer.
+- Do not feed this retail forecast into buyer net-return calculations. Buyer matching and net return continue to use the buyer's listed offer price. The two price bases are different and must remain separate.
+
+Run tests:
+```
+python -m pytest -v
+```

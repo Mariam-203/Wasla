@@ -1,0 +1,7 @@
+﻿{
+    "country":  "Egypt",
+    "commodity":  "Tomatoes",
+    "market":  "National Average",
+    "pricetype":  "RETAIL",
+    "raw_file":  "fpma_api_tomatoes.csv"
+}

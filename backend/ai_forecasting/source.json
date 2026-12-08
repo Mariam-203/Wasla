@@ -1,0 +1,15 @@
+﻿{
+    "currency":  "EGP",
+    "market":  "National Average",
+    "note":  "Official FAO FPMA domestic price series. Latest published observation is October 2026. Retail national average, not a live wholesale or farmgate quote.",
+    "unit":  "Kg",
+    "source":  "FAO FPMA Official API - CAPMAS",
+    "access_route":  "official_fpma_api",
+    "commodity":  "Tomatoes",
+    "series_uuid":  "b259603c-1b4b-40d2-925d-5ca0057288df",
+    "country":  "Egypt",
+    "price_type":  "RETAIL",
+    "observations":  140,
+    "retrieved_at":  "2026-12-08",
+    "latest_observation":  "2026-10-01"
+}
