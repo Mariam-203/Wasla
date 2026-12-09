@@ -90,3 +90,29 @@ def test_lot_recommendations_not_found():
     )
 
     assert response.status_code == 404
+
+def test_get_all_lots_empty():
+    response = client.get("/lots")
+
+    assert response.status_code == 200
+
+    data = response.json()
+
+    assert data["status"] == "success"
+    assert data["total_lots"] == 0
+    assert data["lots"] == []
+
+
+def test_get_all_lots_with_data():
+    client.post("/lots", json=VALID_LOT)
+
+    response = client.get("/lots")
+
+    assert response.status_code == 200
+
+    data = response.json()
+
+    assert data["status"] == "success"
+    assert data["total_lots"] == 1
+    assert len(data["lots"]) == 1
+    assert data["lots"][0]["crop"] == "Tomato"

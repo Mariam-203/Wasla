@@ -13,6 +13,22 @@ router = APIRouter()
 BASE_DIR = Path(__file__).resolve().parents[2]
 BUYERS_FILE = BASE_DIR / "data" / "sample" / "buyers.json"
 
+@router.get("/lots")
+def get_all_lots():
+    try:
+        lots = load_lots()
+
+    except (OSError, ValueError):
+        raise HTTPException(
+            status_code=500,
+            detail="Unable to retrieve crop lots."
+        )
+
+    return {
+        "status": "success",
+        "total_lots": len(lots),
+        "lots": lots
+    }
 
 @router.post("/lots")
 def register_lot(lot: LotCreate):
